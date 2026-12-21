@@ -1,59 +1,76 @@
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date: 1-11-2026
+## Date:
 
-## AIM:
-To create a 3d model from the given isometric drawing using fusion 360 tool.
+## AIM
+To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
 
-## REQUIREMENTS:
-1. Autodesk fusion 360.
-2. 2.Windows 11.
-3. 3.16 GB of RAM (integrated graphics recommend 1GB or more)
-4. 4.2.5 Mbps or faster down
+## REQUIREMENTS
+1. Autodesk fusion 360
+2. Windows 10
+3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## PROCEDURE:
-1. Open Autodesk Fusion 360 and create a New Design.
+## PROCEDURE
 
-2. Select Create Sketch and choose the XY Plane.
+ ### STEP-1:  Start the sketch command
 
-3. Select Create Sketch and choose the XY Plane.
+   Select Sketch > Create Sketch.
 
-4. Draw a rectangle of 100 mm × 50 mm for the main body.
+ ### STEP-2:  Select the Sketch Plane
 
-<img width="450" height="732" alt="Screenshot (35)" src="https://github.com/user-attachments/assets/99ed39d3-6b25-4159-9d86-acd2a7318545" />
+   Select the Front (XZ) Plane
 
-4. Click Finish Sketch and use Extrude to give the body a height of 70 mm.
+### STEP-3: Create a Rectangle 
 
-<img width="412" height="244" alt="Screenshot (37)" src="https://github.com/user-attachments/assets/94397912-0566-442c-89d1-a87be23a7463" />
+   1.	Select Sketch > Rectangle > Center Rectangle.
+   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
+   3.	Click once to begin placing the rectangle.
+   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
+   5.	Click again to place the rectangle.
+   6.	Click Finish Sketch after completing.
 
-5. Select the front face of the main body and create a new sketch.
+ ### STEP-4: Extrude Rectangle in XZ Plane
+   1.	Select Extrude.
+   2.	Select the Rectangle sketch.
+   3.	Click again to place the value.
+   4.	Type in the value of 30mm. 
+   5.	Press ENTER to accept the value.
 
-6. Draw a circle of 50 mm and position it at the required location.
+ ### STEP-5:  Start the sketch command
+   Select Sketch > Create Sketch.
+ ### STEP-6: Select the Sketch Plane
+   Select the FRON SURFACE of rectangular block 
+ ### STEP-7: Create a CIRCLE 
+   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
+   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
+   3.	Click once to begin placing the CIRCLE.
+   4.	Type the Tab button and enter the value DIA 100mm .
+   5.	Click again to place the circle.
+   6.	Click Finish Sketch after completing.
 
-7. Finish the sketch and Extrude the circle outward by 25 mm to create the large cylindrical
-projection.
+ ### STEP-8:  Extrude CIRCLE 
+   1.	Select Extrude.
+   2.	Select the Rectangle sketch.
+   3.	Click again to place the value.
+   4.	Type in the value of 20mm. 
+   5.	Press ENTER to accept the value.
 
- 8. Select the top face on the right side and create a new sketch.
- 
- 9. Draw a circle of 30 mm and Extrude it upward by 10 mm to form the circular boss.
+ ### STEP-9: Start the sketch command
+   Select Sketch > Create Sketch.
+   
+ ### STEP-10: Select the Sketch Plane
+   Select the TOP SURFACE OF RECTANGLE.
+   
+ ### STEP-11: Create a line
+	1.Select Line command.
+	2. Draw the projections in the diagram 
+	3. Click Finish Sketch.
+	4. extrude the sketch.
 
- 10. Select the top face on the left side and create another sketch.
+## INPUT
+![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
-<img width="290" height="707" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/42e696a7-35fe-48bf-aecf-fcc6e0b8e92e" />
-
-11. Draw a square of 20 mm × 20 mm and Extrude it upward by 12 mm.
-
-12. Select the side or top face in the middle portion and create a sketch for the inclined
-feature.
-
-13. Draw the sloping profile with an approximate length of 50 mm and height of 25 mm.
-
-14. Finish the sketch and Extrude the sloping profile across the 50 mm width to form the
-inclined top portion.
-
-15. Check all dimensions and positions, apply Fillet if required, save the model, and
-inspect the final 3D view.
-
-## Sketches:
+## SKETCH
 
 <img width="732" height="669" alt="Screenshot (41)" src="https://github.com/user-attachments/assets/ef34f7f4-7d70-4432-909d-59351d2996cb" />
 
@@ -61,10 +78,6 @@ inspect the final 3D view.
 
 <img width="937" height="692" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/710b7a41-68b2-400d-b669-fc83b935ac03" />
 
-## RESULT:
-Thus, the 3D model is created from the given isometric drawing.
 
-
-
-
-
+## RESULT: 
+ Thus, the 3D model is created from given isometric drawing.
